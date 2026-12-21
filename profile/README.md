@@ -8,7 +8,7 @@
   <!-- <img src="../assets/banner.png" alt="MorniGent Banner" width="1080" /> -->
 </p>
 
-<h1 align="center">🌊 MorniGent — WM 상담 준비·리밸런싱 AI Copilot</h1>
+<h1 align="center">🌊 MorniGent | WM 상담 준비·리밸런싱 AI Copilot</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
