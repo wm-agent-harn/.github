@@ -91,23 +91,94 @@ flowchart LR
 
 <h2 id="screens">🖥️ 주요 화면</h2>
 
-<!-- TODO: 화면 캡처·GIF를 assets/ 에 넣고 주석 해제 (권장 너비 720px, GIF는 10MB 이하) -->
-<!--
-<p align="center"><img src="../assets/main.gif" alt="전체 시연" width="720" /></p>
-<p align="center"><em>전체 시연: 고객 선택 → 진단 → 리밸런싱 → 제안서</em></p>
--->
+<!-- 1열 1행 1화면. 이미지를 assets/ 에 넣은 뒤 해당 줄의 주석과 "TODO: ..." 를 지운다 -->
+<!-- Agent 동작은 GIF(너비 1280px 녹화, 10MB 이하), 정적 화면은 PNG -->
 
-| 데일리 시장 브리핑 | 포트폴리오 AI 의견 | 리밸런싱 |
-|:---:|:---:|:---:|
-| <!-- <img src="../assets/briefing.png" width="280" /> --> TODO | <!-- <img src="../assets/portfolio.png" width="280" /> --> TODO | <!-- <img src="../assets/rebalancing.png" width="280" /> --> TODO |
-| House View 시장 국면과 근거 | 목표 대비 괴리 진단 | 배분 비교와 매매안 |
+### 1. 로그인 · 오늘 할 일
 
-| 고객 제안서 | 사후관리 | 상담 채팅 |
-|:---:|:---:|:---:|
-| <!-- <img src="../assets/proposal.png" width="280" /> --> TODO | <!-- <img src="../assets/aftercare.png" width="280" /> --> TODO | <!-- <img src="../assets/chat.png" width="280" /> --> TODO |
-| 고객용 제안서와 고지 문구 | 점검 고객과 연락 초안 | 고객 맥락 기반 답변 |
+- 직원 로그인 후 오늘 상담할 고객과 처리할 일을 한눈에 확인
 
-화면별 API 연결과 인터랙션은 [`wmah-fe`](https://github.com/wm-agent-harn/wmah-fe)에서 볼 수 있습니다.
+| <!-- <img src="../assets/login.png" alt="로그인" width="860" /> --> TODO: `login.png` |
+|:---:|
+| 로그인 |
+
+| <!-- <img src="../assets/dashboard.png" alt="오늘 할 일 (대시보드)" width="860" /> --> TODO: `dashboard.png` |
+|:---:|
+| 오늘 할 일 (대시보드) |
+
+### 2. 고객 관리
+
+- 고객 검색과 목록, 고객별 통합 개요(성향·IPS·보유자산·상담 이력)
+
+| <!-- <img src="../assets/customers.gif" alt="고객 검색 → 고객 통합 개요" width="860" /> --> TODO: `customers.gif` |
+|:---:|
+| 고객 검색 → 고객 통합 개요 |
+
+### 3. 🏛️ House View Agent — 데일리 시장 브리핑
+
+- 시장 지수·환율·금리로 판정한 시장 국면과 축별 근거
+- 판본 기준일 선택, 승인·반려
+
+| <!-- <img src="../assets/agent-house-view.gif" alt="데일리 시장 브리핑 조회와 승인" width="860" /> --> TODO: `agent-house-view.gif` |
+|:---:|
+| 데일리 시장 브리핑 조회와 승인 |
+
+### 4. 📊 Portfolio Agent — 포트폴리오 분석
+
+- IPS 목표 비중과 현재 비중 비교, 괴리 진단
+- AI 의견(요약·핵심 발견·주의사항)과 재무목표
+
+| <!-- <img src="../assets/agent-portfolio.gif" alt="포트폴리오 분석과 AI 의견" width="860" /> --> TODO: `agent-portfolio.gif` |
+|:---:|
+| 포트폴리오 분석과 AI 의견 |
+
+### 5. ⚖️ Rebalancing Agent — 리밸런싱 제안
+
+- 실행 후 진행 상태 확인, SAA → TAA → Target 배분 비교
+- 매매안, 영향 분석, 경고와 계산 출처(ENGINE/LLM)
+
+| <!-- <img src="../assets/agent-rebalancing.gif" alt="리밸런싱 실행 → 배분 비교 → 매매안" width="860" /> --> TODO: `agent-rebalancing.gif` |
+|:---:|
+| 리밸런싱 실행 → 배분 비교 → 매매안 |
+
+### 6. 📝 Proposal Agent — 고객 제안서
+
+- 리밸런싱 결과로 제안서 생성, 미리보기와 편집
+- 고지 문구 포함, 파일로 내보내기
+
+| <!-- <img src="../assets/agent-proposal.gif" alt="제안서 생성 → 편집 → 내보내기" width="860" /> --> TODO: `agent-proposal.gif` |
+|:---:|
+| 제안서 생성 → 편집 → 내보내기 |
+
+| <!-- <img src="../assets/proposal-export.png" alt="내보낸 제안서 결과물" width="860" /> --> TODO: `proposal-export.png` |
+|:---:|
+| 내보낸 제안서 결과물 |
+
+### 7. 🔔 Aftercare Agent — 사후관리
+
+- 알림 조건 설정 후 실행, 점검이 필요한 고객 카드와 감지 근거
+- 다음 조치와 연락 초안
+
+| <!-- <img src="../assets/agent-aftercare.gif" alt="알림 설정 → 실행 → 알림 후보와 연락 초안" width="860" /> --> TODO: `agent-aftercare.gif` |
+|:---:|
+| 알림 설정 → 실행 → 알림 후보와 연락 초안 |
+
+### 8. 💬 Chat Agent — AI 상담 허브
+
+- 보고 있는 화면과 고객 맥락을 반영한 질의응답
+- 답변 출처와 적합성 판정
+
+| <!-- <img src="../assets/agent-chat.gif" alt="화면 맥락 기반 질문과 답변" width="860" /> --> TODO: `agent-chat.gif` |
+|:---:|
+| 화면 맥락 기반 질문과 답변 |
+
+### 9. 고객 대면 모드
+
+- 상담 중 고객에게 보여줄 수 있는 화면 공유 보기, 글자 크게
+
+| <!-- <img src="../assets/share-mode.png" alt="화면 공유 보기" width="860" /> --> TODO: `share-mode.png` |
+|:---:|
+| 화면 공유 보기 |
 
 <hr />
 
