@@ -322,12 +322,14 @@ docs(persona-ips): add P05 example
 
 <h2 id="team">👥 팀원 구성</h2>
 
-<!-- TODO: 팀원 사진(GitHub 아바타 URL 사용 가능: https://github.com/<id>.png), 이름, GitHub ID, 담당 -->
-
-| Frontend | Backend | Data | AI Agent |
+| 김이정 | 김영운 | 황종훈 | 김민섭 |
 |:---:|:---:|:---:|:---:|
-| <img src="https://github.com/ghost.png" width="100" /><br/>TODO 이름<br/>[@TODO](https://github.com/) | <img src="https://github.com/ghost.png" width="100" /><br/>TODO 이름<br/>[@TODO](https://github.com/) | <img src="https://github.com/ghost.png" width="100" /><br/>TODO 이름<br/>[@TODO](https://github.com/) | <img src="https://github.com/ghost.png" width="100" /><br/>TODO 이름<br/>[@TODO](https://github.com/) |
-| WM 업무 화면, HITL UX | 인증·API, Agent 호출·권한 | Data Mart/Source 적재·품질 | Multi-Agent Flow, 결정론적 엔진 |
+| <a href="https://github.com/shashamalone"><img src="https://github.com/shashamalone.png" width="100" /></a> | <a href="https://github.com/ktheodoreyw"><img src="https://github.com/ktheodoreyw.png" width="100" /></a> | <a href="https://github.com/hoonly01"><img src="https://github.com/hoonly01.png" width="100" /></a> | <a href="https://github.com/GarlicCook"><img src="https://github.com/GarlicCook.png" width="100" /></a> |
+| [@shashamalone](https://github.com/shashamalone) | [@ktheodoreyw](https://github.com/ktheodoreyw) | [@hoonly01](https://github.com/hoonly01) | [@GarlicCook](https://github.com/GarlicCook) |
+| **PO · Frontend · AI Agent** | **PM · Persona Data** | **Data Engineering · Infra** | **Backend · DB** |
+| 서비스 기획, 화면 설계<br/>도메인 지식 학습<br/>Agent 개발 및 평가 | 프로젝트 관리<br/>고객 페르소나 데이터 생성 | 데이터 엔지니어링<br/>인프라 구축<br/>LLM Gateway 구축 | DB 구축, API 구축<br/>Redis 등 운영 관리<br/>서버 배포 |
+| [`wmah-fe`](https://github.com/wm-agent-harn/wmah-fe) · [`wmah-agent`](https://github.com/wm-agent-harn/wmah-agent) | [`wmah-persona`](https://github.com/wm-agent-harn/wmah-persona) | [`wmah-data`](https://github.com/wm-agent-harn/wmah-data) · [`wmah-infra`](https://github.com/wm-agent-harn/wmah-infra) | [`wmah-be`](https://github.com/wm-agent-harn/wmah-be) |
+
 
 <hr />
 
